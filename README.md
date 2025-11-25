@@ -1,0 +1,1 @@
+Para rodar cada fetch, é necessário abrir cada um no cmd, rodar o comando "npm i" e depois "npm start" para testá-los. Vale lembrar que também é necessário rodar o Json Server antes de iniciar a aplicação para que sejam feitas as consultas corretamente.
