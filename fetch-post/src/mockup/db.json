@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "46b2",
+      "name": "Victor Souza",
+      "email": "victor@email.com"
+    },
+    {
+      "id": "41df",
+      "name": "Camila Rocha",
+      "email": "camila@email.com"
+    },
+    {
+      "id": "3d23",
+      "name": "Diego Martins",
+      "email": "diego@email.com"
+    }
+  ]
+}

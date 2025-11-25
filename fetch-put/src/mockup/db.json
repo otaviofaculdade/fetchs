@@ -1,0 +1,8 @@
+{
+    "users": [
+        {"id" : 1, "name" : "Isabela Pereira", "email" : "isabela@gmail.com"},
+        {"id" : 2, "name" : "Gabriel Ribeiro", "email" : "gabriel@gmail.com"},
+        {"id" : 3, "name" : "Sofia Teixeira", "email" : "sofia@gmail.com"},
+        {"id" : 4, "name" : "Rafael Barbosa", "email" : "rafael@gmail.com"}
+    ]
+}
